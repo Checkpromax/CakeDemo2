@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,400;1,700&amp;family=Work+Sans:wght@300;400;500;600&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#201a18",
+            "secondary": "#6f5a52",
+            "on-error-container": "#93000a",
+            "tertiary-container": "#7c7370",
+            "on-background": "#1b1d0e",
+            "on-primary-fixed-variant": "#5e3f35",
+            "on-error": "#ffffff",
+            "surface-container-high": "#eaead1",
+            "on-surface": "#1b1d0e",
+            "secondary-fixed-dim": "#ddc1b7",
+            "surface-container-low": "#f5f5dc",
+            "surface": "#fbfbe2",
+            "on-primary": "#ffffff",
+            "on-primary-fixed": "#2d150d",
+            "surface-dim": "#dbdcc3",
+            "surface-variant": "#e4e4cc",
+            "error": "#ba1a1a",
+            "inverse-primary": "#e9bdae",
+            "tertiary-fixed-dim": "#cfc4c0",
+            "inverse-on-surface": "#f2f2d9",
+            "surface-tint": "#79564b",
+            "secondary-container": "#fadcd2",
+            "on-tertiary-container": "#fffcff",
+            "inverse-surface": "#303221",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#ece0dc",
+            "surface-container": "#efefd7",
+            "tertiary": "#625b58",
+            "outline-variant": "#d4c3be",
+            "on-surface-variant": "#504441",
+            "primary-fixed-dim": "#e9bdae",
+            "on-tertiary": "#ffffff",
+            "on-secondary-fixed": "#271812",
+            "on-primary-container": "#fffcff",
+            "primary-container": "#916c60",
+            "primary-fixed": "#ffdbcf",
+            "surface-container-lowest": "#ffffff",
+            "background": "#fbfbe2",
+            "secondary-fixed": "#fadcd2",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#766057",
+            "primary": "#765449",
+            "on-tertiary-fixed-variant": "#4c4542",
+            "outline": "#827470",
+            "surface-bright": "#fbfbe2",
+            "on-secondary-fixed-variant": "#56423b",
+            "surface-container-highest": "#e4e4cc"
+          },
+          "borderRadius": {
+            "DEFAULT": "1rem",
+            "lg": "2rem",
+            "xl": "3rem",
+            "full": "9999px"
+          },
+          "fontFamily": {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Work Sans"],
+            "label": ["Work Sans"]
+          }
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .bg-flour-texture {
+      background-image: radial-gradient(circle at 2px 2px, rgba(118, 84, 73, 0.05) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-white">
+  <!-- WhatsApp Floating Action -->
+  <a class="fixed bottom-8 right-8 z-[60] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform active:scale-95 flex items-center justify-center"
+    href="#">
+    <span class="material-symbols-outlined text-3xl" data-weight="fill">chat</span>
+  </a>
+  <!-- TopNavBar -->
+  <nav class="fixed top-0 w-full z-50 bg-[#fbfbe2]/80 dark:bg-stone-900/80 backdrop-blur-xl">
+    <div class="flex justify-between items-center px-8 py-4 max-w-screen-2xl mx-auto">
+      <!-- Left: Contact Info -->
+      <div class="hidden lg:flex items-center gap-6 text-[#765449] dark:text-[#d4c3be] font-label text-sm font-medium">
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-lg">call</span>
+          <span>+1 (234) BAKERY-01</span>
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="material-symbols-outlined text-lg">mail</span>
+          <span>helloCake@cake.com</span>
+        </div>
+      </div>
+      <!-- Center: Brand Logo -->
+      <div class="text-2xl font-bold italic text-[#765449] dark:text-[#d4c3be] font-headline tracking-tight">
+        The Artisanal Kitchen
+      </div>
+      <!-- Right: Navigation Links & CTA -->
+      <div class="flex items-center gap-8">
+        <div class="hidden xl:flex items-center gap-6">
+          <a class="text-[#765449] dark:text-white border-b-2 border-[#765449] pb-1 font-label" href="#">Our Story</a>
+          <a class="text-[#625b58] dark:text-stone-400 hover:text-[#765449] transition-colors duration-300 font-label"
+            href="#">The Bakery</a>
+          <a class="text-[#625b58] dark:text-stone-400 hover:text-[#765449] transition-colors duration-300 font-label"
+            href="#">Workshops</a>
+          <a class="text-[#625b58] dark:text-stone-400 hover:text-[#765449] transition-colors duration-300 font-label"
+            href="#">Gallery</a>
+        </div>
+        <button
+          class="bg-primary hover:bg-primary-container text-on-primary px-6 py-2.5 rounded-full font-bold text-sm transition-all duration-300 scale-95 active:scale-90 shadow-sm">
+          Order Now
+        </button>
+      </div>
+    </div>
+  </nav>
+  <main class="pt-20">
+    <!-- Hero Section -->
+    <section class="relative min-h-[921px] flex items-center px-8 lg:px-24 overflow-hidden">
+      <div class="grid lg:grid-cols-2 gap-12 items-center max-w-screen-2xl mx-auto w-full py-16">
+        <div class="z-10 order-2 lg:order-1">
+          <span
+            class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs uppercase tracking-widest mb-6">Handmade
+            with Heart</span>
+          <h1 class="font-headline text-6xl md:text-8xl text-primary font-bold tracking-tight mb-8 leading-[1.1]">
+            Made Fresh <br />
+            <span class="italic font-light text-secondary">at Home</span>
+          </h1>
+          <p class="text-on-surface-variant text-xl max-w-md mb-12 leading-relaxed">
+            Authentic, small-batch recipes crafted in our family kitchen using organic ingredients and a dash of morning
+            sunshine.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="bg-primary text-on-primary px-10 py-5 rounded-full text-lg font-bold hover:shadow-xl transition-all hover:-translate-y-1 bg-gradient-to-r from-primary to-primary-container">
+              Order Fresh Cakes
+            </button>
+            <button
+              class="border-2 border-outline-variant text-primary px-10 py-5 rounded-full text-lg font-bold hover:bg-surface-container transition-all">
+              View Menu
+            </button>
+          </div>
+        </div>
+        <div class="relative order-1 lg:order-2">
+          <div class="absolute -top-12 -right-12 w-64 h-64 bg-surface-container-high rounded-full blur-3xl opacity-60">
+          </div>
+          <div
+            class="relative z-10 rounded-xl overflow-hidden shadow-2xl rotate-2 hover:rotate-0 transition-transform duration-700 aspect-[4/5] lg:aspect-auto">
+            <img alt="Rustic homemade cake" class="w-full h-full object-cover"
+              data-alt="Close-up of a rustic naked cake topped with fresh berries and sprigs of rosemary, warm golden hour lighting on a wooden table"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9aF46s8UdjvYe3XJ3uuYLke-O1OtwsOnKp_-fuDJDkPCFGGGw6lH8slKKnDgvy54BowkWyoJ6VkylOOC6VbNN-JeveCbsvva7XWudj0axANTH79IbVhQRkBhC9oJ99d_MmBNpxkbXz7K_lay-L_6BNnAfOThkBTWw3ElPSEP31hnO2yS-8EPUrwsGAEBGFqSAuhjPVxPhiiFsFGkZtBfX7wZvSDSfUg3_cvsG_Wk4eEiQX1t-zK2hUPsK_3TZ86sAZn7sGeMcSt56" />
+            <div class="absolute bottom-6 left-6 bg-white/90 backdrop-blur px-4 py-3 rounded-lg">
+              <div class="flex items-center gap-2 mb-1">
+                <div class="flex">
+                  <span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+                  <span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+                  <span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+                  <span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+                  <span class="material-symbols-outlined text-primary text-sm" data-weight="fill">star</span>
+                </div>
+                <span class="text-xs font-bold text-on-surface">4.9 Rating</span>
+              </div>
+              <p class="text-[10px] uppercase tracking-tighter text-on-surface-variant">Voted Best Local Baker 2023</p>
+            </div>
+          </div>
+          <!-- Decorative element -->
+          <div
+            class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-lg shadow-lg hidden md:block z-20 max-w-[200px]">
+            <p class="font-headline italic text-primary text-lg mb-2">"Tastes just like grandma's kitchen."</p>
+            <p class="text-xs font-label text-on-surface-variant">— Sarah J., Local Foodie</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Gallery Section -->
+    <section class="py-24 bg-surface-container-low">
+      <div class="max-w-screen-2xl mx-auto px-8">
+        <div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-16">
+          <div>
+            <h2 class="font-headline text-4xl md:text-5xl text-primary font-bold mb-4">Our Daily Batch</h2>
+            <p class="text-on-surface-variant max-w-lg">Every loaf, cookie, and cake is photographed in our kitchen
+              before it finds its home. No stock photos, just honest baking.</p>
+          </div>
+          <div class="flex gap-4">
+            <span
+              class="px-6 py-2 rounded-full bg-surface-variant text-on-surface-variant font-label text-sm uppercase tracking-widest">#HomeBaked</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <!-- Gallery Item 1 -->
+          <div class="group cursor-pointer">
+            <div
+              class="rounded-lg overflow-hidden aspect-square mb-4 shadow-sm group-hover:shadow-lg transition-all duration-500">
+              <img alt="Artisan Sourdough"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Aerial shot of freshly baked sourdough bread with a perfect ear, dusted with flour on a dark linen cloth"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5F9AmHv5sOTjpVDP1Wz7uQsa6xMh9gVjhjfoT9v944ytzKpQebBKkGJuKw91GpXTmVvU4UkSMBJDi6yjFUHQvaoGmL9fTeRGpwEj0Pkp1PBkTZHSWgY_oNruPeAT8ZUgWZdmHqhTOsSPCoym-9VkHHHFGeGWEEOs5a2XwIHMofvO7-G-b4X9mzRCwkTPuve3n7tU4FRHGQ-VGcFHh6uzLT6jrLa27S1IB5QGA5BbN6oj5vw6BKWcTKYke4C4E_2ZuTUNnnSnhUHII" />
+            </div>
+            <div class="flex justify-between items-center px-1">
+              <h3 class="font-bold text-lg text-primary">Sourdough Loaf</h3>
+              <span
+                class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-md text-[10px] font-bold uppercase">Baked
+                3h ago</span>
+            </div>
+          </div>
+          <!-- Gallery Item 2 -->
+          <div class="group cursor-pointer pt-8">
+            <div
+              class="rounded-lg overflow-hidden aspect-square mb-4 shadow-sm group-hover:shadow-lg transition-all duration-500">
+              <img alt="Chocolate Cookies"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Stack of chewy chocolate chip cookies with sea salt sprinkles, soft morning light in a cozy kitchen setting"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAw0QeHCoMc6Dj-DQENz8IHYQwpYZAYIDl5VYdUstGpdEhXZv-fXs7NuQMN6XAemNzZeQhvcKqF8sXy0c6AoVXMQq4CaQ_QbX8YTDEYdVFUmspksc61qDgWNI1VKwW8MLXilF7mbY_Ae-CSubMwl0qm41J1OltSvbU93ROmujaAs0ELPw5reGcf_jIcANu-zaUeHb5sHXLXscgTr0HatNviAZ_RrfMQ9PFmw3VEdHvRVdskIE-rbx5zn-rBQY1V0dCTzoB7JTwKuaiS" />
+            </div>
+            <div class="flex justify-between items-center px-1">
+              <h3 class="font-bold text-lg text-primary">Salted Choc Chip</h3>
+              <span
+                class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-md text-[10px] font-bold uppercase">Fresh
+                Batch</span>
+            </div>
+          </div>
+          <!-- Gallery Item 3 -->
+          <div class="group cursor-pointer">
+            <div
+              class="rounded-lg overflow-hidden aspect-square mb-4 shadow-sm group-hover:shadow-lg transition-all duration-500">
+              <img alt="Lemon Tart"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Bright lemon meringue tart with toasted peaks, elegant white plate on a marble countertop"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCMWkbXUipUOX729EA6uyxqQy3SHbKcuY5_Fky6v_TU5_YGhBFqDvKO28AC996gAVViShs6dl2PhYKQDJosmHPS0LF3_bB-O4ryR_XVdi6g6OKvR8V3Xw1M-1nD6hHIxZStTv5r5dn-RJF1-WKmewA1xG6tl2DFZT0EKV8pGv0DSp3Quf2VHbvW5oHJFiaMzWRy5qETouCyFE0DfeTeAtDkG-Py0afIy5VItYHhTIRjW5RSjHG4ieBqmuo-I8ip-U4_ey-enQcCARU" />
+            </div>
+            <div class="flex justify-between items-center px-1">
+              <h3 class="font-bold text-lg text-primary">Lemon Meringue</h3>
+              <span
+                class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-md text-[10px] font-bold uppercase">Seasonal</span>
+            </div>
+          </div>
+          <!-- Gallery Item 4 -->
+          <div class="group cursor-pointer pt-8">
+            <div
+              class="rounded-lg overflow-hidden aspect-square mb-4 shadow-sm group-hover:shadow-lg transition-all duration-500">
+              <img alt="Focaccia"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                data-alt="Olive and rosemary focaccia bread glistening with oil, fresh out of the oven in a cast iron pan"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlPrwR2qUNCEM6-LYmGnYB7rZV_-NOJwfj9bT8bn_gQCUFTzFqiW1Nzxuu6p9Kcepy9rANzEAqlWi0X1alq3N6KU9R7VxJByZwldwu5pmHDEm8rwPheNmpPr97jGRqV4lUwM46zqztsWK1BBuA5Nvz-G53a0gjma-nVj7_81V8g-RGGX_h-H8vTCzURQJTWAd5_vz43rShsKuelwvp27noax9ZUIviTwi_1e3u7gz6Gr54tT91AhO2q2LKFcEH5V0i5Z--guhjtsvJ" />
+            </div>
+            <div class="flex justify-between items-center px-1">
+              <h3 class="font-bold text-lg text-primary">Garden Focaccia</h3>
+              <span
+                class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed-variant rounded-md text-[10px] font-bold uppercase">Pre-order</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Order Form Section -->
+    <section class="py-24 relative overflow-hidden">
+      <div class="absolute inset-0 bg-flour-texture opacity-50"></div>
+      <div class="max-w-4xl mx-auto px-8 relative z-10">
+        <div class="bg-surface-container-lowest p-12 lg:p-20 rounded-xl shadow-xl border border-outline-variant/10">
+          <div class="text-center mb-16">
+            <span class="material-symbols-outlined text-5xl text-primary mb-4" data-weight="fill">verified_user</span>
+            <h2 class="font-headline text-4xl text-primary font-bold mb-4">Request Your Fresh Order</h2>
+            <p class="text-on-surface-variant max-w-lg mx-auto">
+              Every order is custom-made. Please allow 48 hours for us to source the freshest ingredients and bake with
+              the care you deserve.
+            </p>
+          </div>
+          <form class="space-y-8">
+            <div class="grid md:grid-cols-2 gap-8">
+              <div class="space-y-2">
+                <label class="font-label text-sm font-semibold text-primary uppercase tracking-wider ml-1">Your
+                  Name</label>
+                <input
+                  class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/40 transition-all text-on-surface placeholder:text-outline"
+                  placeholder="John Doe" type="text" />
+              </div>
+              <div class="space-y-2">
+                <label class="font-label text-sm font-semibold text-primary uppercase tracking-wider ml-1">Email
+                  Address</label>
+                <input
+                  class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/40 transition-all text-on-surface placeholder:text-outline"
+                  placeholder="john@example.com" type="email" />
+              </div>
+            </div>
+            <div class="space-y-2">
+              <label class="font-label text-sm font-semibold text-primary uppercase tracking-wider ml-1">What are you
+                craving?</label>
+              <select
+                class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/40 transition-all text-on-surface appearance-none">
+                <option>Custom Celebration Cake</option>
+                <option>Weekly Bread Subscription</option>
+                <option>Cookie Platter</option>
+                <option>Seasonal Pastry Box</option>
+              </select>
+            </div>
+            <div class="space-y-2">
+              <label class="font-label text-sm font-semibold text-primary uppercase tracking-wider ml-1">Special
+                Instructions (Allergies, Flavors...)</label>
+              <textarea
+                class="w-full bg-surface-container-highest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/40 transition-all text-on-surface placeholder:text-outline"
+                placeholder="Tell us about your preferences..." rows="4"></textarea>
+            </div>
+            <div class="flex items-start gap-4 p-4 bg-surface rounded-lg">
+              <span class="material-symbols-outlined text-primary" data-weight="fill">clean_hands</span>
+              <p class="text-xs text-on-surface-variant leading-relaxed">
+                <span class="font-bold text-primary">Hygiene First:</span> We maintain a sterile home-kitchen
+                environment, using professional-grade sanitation protocols for every single batch.
+              </p>
+            </div>
+            <button
+              class="w-full bg-primary text-on-primary py-5 rounded-full text-xl font-bold hover:shadow-2xl transition-all hover:-translate-y-1 bg-gradient-to-r from-primary to-primary-container"
+              type="submit">
+              Place Order Inquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-[#dbdcc3] dark:bg-stone-950 w-full pt-16 pb-8">
+    <div class="flex flex-col items-center gap-8 px-12 max-w-screen-2xl mx-auto">
+      <div class="text-lg font-semibold text-[#765449] dark:text-[#d4c3be] font-headline">The Artisanal Kitchen</div>
+      <div class="flex flex-wrap justify-center gap-12 text-[#625b58] font-label text-sm uppercase tracking-widest">
+        <a class="hover:text-[#765449] underline underline-offset-4 transition-opacity" href="#">Hygiene Standards</a>
+        <a class="hover:text-[#765449] underline underline-offset-4 transition-opacity" href="#">Recipe Index</a>
+        <a class="hover:text-[#765449] underline underline-offset-4 transition-opacity" href="#">Testimonials</a>
+        <a class="hover:text-[#765449] underline underline-offset-4 transition-opacity" href="#">Privacy</a>
+      </div>
+      <div class="flex gap-6">
+        <a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary hover:scale-110 transition-transform"
+          href="#">
+          <span class="material-symbols-outlined">camera</span>
+        </a>
+        <a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary hover:scale-110 transition-transform"
+          href="#">
+          <span class="material-symbols-outlined">restaurant</span>
+        </a>
+        <a class="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-primary hover:scale-110 transition-transform"
+          href="#">
+          <span class="material-symbols-outlined">location_on</span>
+        </a>
+      </div>
+      <p class="text-[#765449] dark:text-[#d4c3be] font-label text-xs tracking-widest text-center mt-8">
+        © 2024 The Artisanal Digital Kitchen. Crafted with flour and soul.
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
